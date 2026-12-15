@@ -1,2 +1,1 @@
-# Yodgor_furnitura
-Yodgor
+# 
